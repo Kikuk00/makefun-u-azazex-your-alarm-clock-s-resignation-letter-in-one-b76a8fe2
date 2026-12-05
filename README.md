@@ -1,0 +1,14 @@
+[![make.fun · u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Kikuk00/makefun-u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Kikuk00/makefun-u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![submissions](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Kikuk00/makefun-u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/submissions.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+
+# Your Alarm Clock's Resignation Letter, In One Line
+
+> Effective immediately, I resign: five years of 6 a.m. alarms, nine snoozes a morning, and not one thank-you. My replacement starts Monday — good luck waking it up.
+
+The line is a real resignation in miniature: it opens with the formal "Effective immediately, I resign", then files a full grievance ledger (five years, 6 a.m. alarms, nine snoozes a morning, zero thanks), and closes with a handover note — the replacement starts Monday — plus a parting shot at the owner. It is written entirely in the clock's own voice, and the humour comes from how seriously the clock takes its job: it treats five years of unthanked 6 a.m. service as a labour dispute, not a joke, which is exactly where the comedy lives.
+
+## How it works
+
+`main.py` (Python 3.13, standard library only) holds the line as a fixed string constant, validates it (1–199 characters, valid UTF-8, not whitespace-only, exactly one line, no stray control characters), and writes it with a single trailing newline to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`). It then re-reads the written file and re-validates it. The program is deterministic, uses no network and no randomness, and reads no files outside itself.
